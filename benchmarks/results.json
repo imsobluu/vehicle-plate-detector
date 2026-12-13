@@ -1,0 +1,16 @@
+{
+  "status": "experimental",
+  "evaluation": "VRP validation subset, 320 images, INT8 at score > 0.05 and IoU ≥ 0.50. 318 TP, 17 FP and 9 FN. This measures localization only.",
+  "variants": {
+    "int8": {
+      "bytes": 3322185,
+      "graph_sha256": "eba2cdc1b68803fe7848159b55775589e28bb0990bacc9afb2429ba645c99b99",
+      "source_sha256": "9859b64095c25f3f84ac6224e97a4becfa1b2607f4903258628edf00323e9506"
+    },
+    "fp32": {
+      "bytes": 12112829,
+      "graph_sha256": "37fef339b47bc2ed64f892de49f81ea8cbbf5bcd206211ff256194d4800b43b2",
+      "source_sha256": "e34b1b56da1d40bd9c5cd05801f2424eafe3cf6ba25c6a2f98666888f651381f"
+    }
+  }
+}

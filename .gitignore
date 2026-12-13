@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.env*
+*.pt
+*.npy
+*.jpg
+*.png
+*.pdf
+*.zip
+*.csv
+*.jsonl
+runs/
+data/
+.DS_Store
+.ruff_cache/

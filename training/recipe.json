@@ -1,0 +1,4 @@
+{
+  "method": "The VRP checkpoint was adapted for three epochs on 1,978 examples with screened labels. Static INT8 quantization followed fine-tuning.",
+  "blind_evaluation": false
+}

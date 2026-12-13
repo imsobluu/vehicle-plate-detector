@@ -1,0 +1,9 @@
+{
+  "kind": "boxes",
+  "variants": {
+    "int8": "models/vehicle-plate-detector-int8.onnx",
+    "fp32": "models/vehicle-plate-detector-fp32.onnx"
+  },
+  "labels": null,
+  "threshold": 0.05
+}

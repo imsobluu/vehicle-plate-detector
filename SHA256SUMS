@@ -1,0 +1,2 @@
+e111bcd83319fdf3e82e18dfb38de6bdcbfca6ccc4ae15ccb3c7863cdf897e29  models/vehicle-plate-detector-int8.onnx
+f8f02f50bf298982acb8824dcc258166e5f73c3a9de917056e44423d40c0f3ff  models/vehicle-plate-detector-fp32.onnx
