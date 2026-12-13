@@ -46,3 +46,7 @@ The repository contains a training summary and inference artifacts. Training dat
 Based on [Ultralytics YOLOv8n](https://github.com/ultralytics/ultralytics), distributed under GNU AGPL v3. The adapted weights and detector postprocessing derive from [Thai Plate Detector](https://github.com/imsobluu/thai-plate-detector). The base checkpoint used [Vehicle Registration Plates v1](https://universe.roboflow.com/augmented-startups/vehicle-registration-plates-trudk/dataset/1) by Augmented Startups, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Fine-tuning also used [Thailand License Plates v1](https://universe.roboflow.com/cmu-tbqef/thailand-license-plates-uzyyl) by CMU, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with converted detection labels.
 
 [GitHub project](https://github.com/imsobluu/vehicle-plate-detector)
+
+## License
+
+The code and model weights are licensed under the [GNU Affero General Public License v3.0](https://huggingface.co/imsobluu/vehicle-plate-detector/blob/main/LICENSE). Third-party materials retain their respective licenses.
